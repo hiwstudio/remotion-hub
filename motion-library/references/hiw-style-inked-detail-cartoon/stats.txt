@@ -1,0 +1,6 @@
+duration_s: 531
+cuts: 179
+avg_shot_len_s: 2.97
+cuts_per_min: 20.2
+resolution: 1920x1080
+fps: 30/1

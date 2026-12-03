@@ -1,0 +1,59 @@
+[0:00.00] Watch this full video and you will know how to turn your own audio clip into a high-end documentary that people actually want to watch.
+[0:06.28] If you really want to hold attention and print views on social media, you're going to want to learn how to edit like this.
+[0:11.40] And with it being 2026, by learn, I actually just mean steal my prompt.
+[0:15.64] >> 1950 Alan Turing asks one question. Can machines think?
+[0:21.52] 1956 Dartmouth gives it a name. Artificial intelligence.
+[0:27.12] 1958 Frank Rosenblatt builds a machine that learns.
+[0:31.56] The New York Times reports it will one day walk, talk, and be conscious of its existence.
+[0:37.52] Then it fails. AI goes dark for decades until Geoffrey Hinton and a few rebels refuse
+[0:44.32] to quit. Don't program it. Train it. Billions of examples, trillions of tiny adjustments until
+[0:51.60] patterns become predictions and predictions start to look like thought.
+[0:56.44] >> Now, I don't know about you, but that looked pretty good to me, especially considering it was all one fluid movement.
+[1:01.56] This is basically unlimited power if you want to grow a YouTube channel. You just have to have enough brain cells to come up with a script that people actually want
+[1:07.88] to listen to. Well, actually AI can do that, too. Now,
+[1:14.64] if you ever tried making something like this with ChatGPT or Claude and you're thinking, well, mine didn't look like that, it's because it all comes down
+[1:20.92] to prompting and references. But I would argue that references play a bigger role.
+[1:25.28] Something behind the scenes that you don't see in my videos is I spend a lot of time looking for references.
+[1:29.84] I'm not creative in any way. If you met me in person, you would think that I'm brain dead.
+[1:33.40] But on the bright side, I know how to steal, so let's go steal something. So, I'm going to load up Pinterest here and I'm going to search 3D documentary
+[1:40.40] in one tab, cinematic newspaper animations in another tab, and then documentary map animations in another tab.
+[1:47.24] Now, I can go between these tabs here and start clicking on different images and saving them to a folder.
+[1:52.60] So, each new image that we click here will bring up a new set of similar images so that we can start to build a similar style.
+[1:58.60] Most people would stop doing this after or three minutes because they're getting overloaded with dopamine from how awesome these references are.
+[2:04.85] But I personally keep going for 20 or 30 minutes or even an hour so that I'm super happy and I have a very good direction in my head for
+[2:11.33] at least where I think I want my edit to go. So, if you have a Claude subscription already, you can just use that.
+[2:16.41] I'm going to be using Abacus AI Agent, which is the sponsor of today's video, and it gives you access to all of the models I've ever used for only
+[2:22.81] $10 a month. There's a link to it in the description. So, I'm going to select down here and select the model I want, which is
+[2:29.05] Claude Opus 5.5. So, as I'm getting better at prompting, I can start to get 30-40 second long clips that are essentially
+[2:35.65] continuous motion. Of course, before you would have to generate multiple different clips and the agent would place it on a timeline, which still works, but
+[2:42.53] this is just a different style and I didn't know it was this capable. Now, this prompt here is in the description, so you can just copy and paste that.
+[2:49.29] It's optimized for the demo I played in the intro and it did take me a lot of tries to get it to flow that smoothly.
+[2:55.05] So, if you ever want to switch up the style completely, I'll kind of show you how I prompted it.
+[2:58.97] The first rule I gave it was build everything with code, no AI video generator.
+[3:03.21] The first version here was not great. It kind of looked like a PowerPoint presentation. The second one here wasn't great either, so I gave it
+[3:09.49] real material to work with. I basically asked it to give me a list of everything it needs and then I just handed those assets over to it.
+[3:15.57] And this just included things like the actual photos of the historical people. So, this round was a lot better, but it still wasn't great.
+[3:21.45] So, I basically just told it everything that was wrong. I told it it was rushing too fast so I couldn't read any of the words.
+[3:26.89] There'd be certain phrases like artificial intelligence that would just pop up in multiple areas when it wasn't needed.
+[3:32.01] And so, this is when I just told it to slow down, put more time into the design, smooth camera movement, and readability.
+[3:37.77] I also told it to ask me questions if anything was unclear. You can start to see the secret isn't one magic prompt.
+[3:43.53] It just comes down to knowing how to work with it and not getting discouraged when it gives you a bad result.
+[3:47.93] And then obviously, when you finally nail it like this, it's easy to keep up the fast pace as long as the style relatively stays the same.
+[3:53.73] So, the last step is sound design and for this, I used a timeline and ChatGPT-6 Astra.
+[3:59.29] Now, Abacus AI Agent has something called X High Mode, which combines Opus 5.5 and GPT-6 Astra.
+[4:06.61] It essentially has them work together, and this is perfect because these are the two models I use for my editing workflow.
+[4:12.21] You just have to be very clear here about which model you want doing what. And obviously, in my last video, I explained you want a Claude for motion
+[4:18.57] graphics, and then ChatGPT-6 Astra for cutting up your footage and sound design.
+[4:23.09] And in this case, I already gave it direct access to my folders and sound design, and then I just went in myself after and tweaked a few of
+[4:29.21] the sound effects. Now, another thing I want to show you quick is on the homepage, you can see there's multiple tabs.
+[4:34.05] If we select a voice and then audio generation, we can feed it our script, and it will generate a voiceover for your video.
+[4:39.97] And of course, you can give this back to the agent, and it will layer all of the motion design on top of it.
+[4:44.57] If you want the sound effects I used in this video, comment down below, and I'll probably put a link in the description if if that
+[4:50.85] comment gets enough likes. Anyways, here's another version I did using the same audio clip.
+[4:54.93] >> 1950, Alan Turing asks one question, can machines think?
+[5:00.81] 1956, Dartmouth gives it a name, artificial intelligence.
+[5:06.41] 1958, Frank Rosenblatt builds a machine that learns.
+[5:10.81] The New York Times reports it will one day walk, talk, and be conscious of its existence.
+[5:16.81] Then, it fails. AI goes dark for decades until Geoffrey Hinton and a few rebels refuse
+[5:23.57] to quit. Don't program it, train it. Billions of examples, trillions of tiny adjustments until
+[5:30.85] patterns become predictions, and predictions start to look like thought.

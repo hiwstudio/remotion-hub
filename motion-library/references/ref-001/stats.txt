@@ -1,0 +1,9 @@
+duration_s: 78.6
+resolution: 1080x1920
+fps: 30
+codec: h264 (yt format 137+140)
+hard_changes: 13   # scene>0.1; see cuts.txt
+avg_gap_s: 6.05
+changes_per_min: 9.9
+strong_changes: 6   # scdet score>8; see scdet.txt
+note: word-by-word text accretion does not trip scene detection; these are section/tonal changes, not conventional cuts.

@@ -1,0 +1,16 @@
+Link to Abacus AI Agent: https://agent.abacus.ai/zan
+
+Link to Prompt: https://docs.google.com/document/d/19Bz2tmn57b0unK2kUGFOsIAzjWWNxhnn_TuZqA-XZIk/edit?usp=sharing
+
+Claude Opus 5.5 edited this Netflix-level documentary from just my audio, a few reference images and a prompt. Here's the exact AI video editing workflow so you can copy it and make cinematic documentary videos for YouTube, Instagram and TikTok, even if you're a beginner.
+
+In this video:
+• Finding references on Pinterest for 3D documentary, cinematic newspaper animations and documentary map animations
+• Prompting Claude Opus 5.5 to build motion graphics with code, no AI video generator
+• What to tell the AI when your first version looks like a PowerPoint
+• AI sound design with GPT 6 Astra and X High mode
+• Making an AI voiceover from your script and layering motion design on top
+
+The secret isn't one magic prompt. It's good references, clear feedback and not quitting after one bad result. Once your style is locked in, you can make cinematic edits fast.
+
+#AIVideoEditing #ClaudeAI #DocumentaryEditing
